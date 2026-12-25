@@ -19,7 +19,8 @@ RUN pip install --no-cache-dir --upgrade pip && \
 COPY app.py .
 COPY rag_pipeline.py .
 COPY config.py .
-COPY ingest_documents.py .
+COPY requirements.txt .
+
 
 EXPOSE 8501
 
