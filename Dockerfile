@@ -20,7 +20,7 @@ COPY app.py .
 COPY rag_pipeline.py .
 COPY config.py .
 COPY ingest_documents.py .
-COPY all_policy_documents ./all_policy_documents
+
 EXPOSE 8501
 
 CMD ["streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.port=8501"]
